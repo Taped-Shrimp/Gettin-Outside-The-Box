@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://crprte4u0lvfe"]
+
+[ext_resource type="VideoStream" uid="uid://c52ycumv2mnt1" path="res://202603171711.ogv" id="1_7msfb"]
+[ext_resource type="Script" uid="uid://cnskfxu6vcqbd" path="res://button_2.gd" id="2_hnhjw"]
+
+[node name="Node2D" type="Node2D" unique_id=1672079895]
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=1786129486]
+offset_left = -17697.0
+offset_top = -7407.0
+offset_right = 22173.0
+offset_bottom = 11762.0
+color = Color(0, 0, 0.25490198, 0.44705883)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=427085065]
+offset_left = 568.0
+offset_top = -5.0
+offset_right = 1391.0
+offset_bottom = 1125.0
+stream = ExtResource("1_7msfb")
+autoplay = true
+expand = true
+loop = true
+
+[node name="Button7" type="Button" parent="." unique_id=1311096879]
+offset_top = -2.9999998
+offset_right = 764.0
+offset_bottom = 191.0
+scale = Vector2(0.4823164, 0.40955555)
+theme_override_font_sizes/font_size = 100
+text = "Leave"
+script = ExtResource("2_hnhjw")
+metadata/_edit_use_anchors_ = true

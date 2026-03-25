@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://73kb5e7qkber"]
+
+[ext_resource type="Script" uid="uid://cmdemqnf3k2ga" path="res://roll.gd" id="1_us4ls"]
+[ext_resource type="Script" uid="uid://devuyjq5tx532" path="res://button.gd" id="2_vrgdt"]
+[ext_resource type="Script" uid="uid://cnskfxu6vcqbd" path="res://button_2.gd" id="3_ft62e"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_us4ls"]
+font_size = 100
+
+[node name="Node2D" type="Node2D" unique_id=1110688166]
+position = Vector2(0, -138)
+script = ExtResource("1_us4ls")
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=353316944]
+offset_left = -18235.0
+offset_top = -7274.0
+offset_right = 21635.0
+offset_bottom = 11895.0
+color = Color(0, 0, 0, 1)
+
+[node name="Button" type="Button" parent="." unique_id=1417750272]
+offset_left = 387.0
+offset_top = 676.0
+offset_right = 698.0
+offset_bottom = 870.0
+theme_override_font_sizes/font_size = 100
+text = "Yes"
+script = ExtResource("2_vrgdt")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=744980879]
+offset_left = 1285.0
+offset_top = 676.0
+offset_right = 1596.0
+offset_bottom = 870.0
+theme_override_font_sizes/font_size = 100
+text = "Nah"
+script = ExtResource("3_ft62e")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="." unique_id=609957418]
+offset_left = 719.0
+offset_top = 326.0
+offset_right = 1230.0
+offset_bottom = 439.0
+text = "You Sure?"
+label_settings = SubResource("LabelSettings_us4ls")
+metadata/_edit_use_anchors_ = true

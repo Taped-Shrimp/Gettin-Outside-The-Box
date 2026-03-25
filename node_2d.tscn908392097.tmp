@@ -1,0 +1,52 @@
+[gd_scene load_steps=6 format=3 uid="uid://v5d3n76v0o6p"]
+
+[ext_resource type="Script" uid="uid://dyagsopri1v3n" path="res://character_body_2d.gd" id="2_0hol4"]
+[ext_resource type="Texture2D" uid="uid://b7pxrwa4mv3kt" path="res://Sprite.png" id="3_q6r6c"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kdubu"]
+font_size = 30
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d21ai"]
+size = Vector2(256.5, 202.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rj586"]
+size = Vector2(864, 241)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Node" type="Node" parent="."]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+script = ExtResource("2_0hol4")
+speed = null
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Player"]
+
+[node name="Label" type="Label" parent="Player/CanvasLayer"]
+offset_left = 182.0
+offset_top = 141.0
+offset_right = 468.0
+offset_bottom = 244.0
+text = "dddd"
+label_settings = SubResource("LabelSettings_kdubu")
+
+[node name="Sprite" type="Sprite2D" parent="Player"]
+position = Vector2(449, 449)
+scale = Vector2(0.29166666, 0.22685187)
+texture = ExtResource("3_q6r6c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(423.75, 440.75)
+shape = SubResource("RectangleShape2D_d21ai")
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+position = Vector2(449, 449)
+scale = Vector2(0.29166666, 0.22685187)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(437, 666)
+shape = SubResource("RectangleShape2D_rj586")

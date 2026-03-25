@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://bedd8nrslwa1a"]
+
+[ext_resource type="Script" uid="uid://c2uwlycyfrxmf" path="res://labsel.gd" id="1_je2dy"]
+[ext_resource type="Script" uid="uid://dl1432e2t3b06" path="res://buttosn.gd" id="2_uy20o"]
+[ext_resource type="Script" uid="uid://bbey18grsaptp" path="res://bustton_2.gd" id="3_1coyy"]
+[ext_resource type="Script" uid="uid://cnskfxu6vcqbd" path="res://button_2.gd" id="3_je2dy"]
+[ext_resource type="Script" uid="uid://bi0ky8yn1k0ve" path="res://buttson_3.gd" id="4_jowbn"]
+[ext_resource type="Script" uid="uid://cff20vl07jd02" path="res://button_6.gd" id="5_2tiof"]
+[ext_resource type="Script" uid="uid://delu6u2pox51x" path="res://button_5.gd" id="5_onsd4"]
+[ext_resource type="AudioStream" uid="uid://c6epbnjlbkmyy" path="res://trjujyr5hkui.mp3" id="9_jowbn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sgb6p"]
+font_size = 100
+
+[node name="Node2D" type="Node2D" unique_id=1032006689]
+position = Vector2(-212, 18)
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=2055107143]
+offset_left = -17697.0
+offset_top = -7407.0
+offset_right = 22173.0
+offset_bottom = 11762.0
+color = Color(0, 0, 0.25490198, 0.44705883)
+
+[node name="Label" type="Label" parent="." unique_id=353313866]
+offset_left = 227.0
+offset_top = -15.0
+offset_right = 860.0
+offset_bottom = 98.0
+text = "What is it"
+label_settings = SubResource("LabelSettings_sgb6p")
+script = ExtResource("1_je2dy")
+
+[node name="Button" type="Button" parent="." unique_id=359113239]
+offset_left = 424.0
+offset_top = 101.0
+offset_right = 1188.0
+offset_bottom = 295.0
+theme_override_font_sizes/font_size = 100
+text = "Give Feedback"
+script = ExtResource("2_uy20o")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=1129670661]
+offset_left = 424.0
+offset_top = 306.0
+offset_right = 1188.0
+offset_bottom = 500.0
+theme_override_font_sizes/font_size = 100
+text = "HELP"
+script = ExtResource("3_1coyy")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button3" type="Button" parent="." unique_id=778037422]
+offset_left = 424.0
+offset_top = 513.0
+offset_right = 1188.0
+offset_bottom = 707.0
+theme_override_font_sizes/font_size = 90
+text = "Bad Game Idea"
+script = ExtResource("4_jowbn")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button7" type="Button" parent="." unique_id=894286239]
+offset_left = 1199.0
+offset_top = 516.0
+offset_right = 1963.0
+offset_bottom = 710.0
+theme_override_font_sizes/font_size = 100
+text = "Leave"
+script = ExtResource("3_je2dy")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button5" type="Button" parent="." unique_id=1072550680]
+offset_left = 1202.0
+offset_top = 101.0
+offset_right = 1966.0
+offset_bottom = 295.0
+theme_override_font_sizes/font_size = 60
+text = "Taped Shrimp Website"
+script = ExtResource("5_onsd4")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button6" type="Button" parent="." unique_id=1078063327]
+offset_left = 1199.0
+offset_top = 305.0
+offset_right = 1963.0
+offset_bottom = 499.0
+theme_override_font_sizes/font_size = 70
+text = "Taped Shrimp Merch"
+script = ExtResource("5_2tiof")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1383078541]
+stream = ExtResource("9_jowbn")
+volume_db = -4.269
+autoplay = true
+parameters/looping = true

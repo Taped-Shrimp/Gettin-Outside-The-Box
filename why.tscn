@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dgkwifjwb6vtf"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_y7qsa"]
+font_size = 80
+
+[sub_resource type="LabelSettings" id="LabelSettings_p0qld"]
+font_size = 50
+
+[node name="Node2D" type="Node2D" unique_id=448928341]
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=551431301]
+offset_left = -17697.0
+offset_top = -7407.0
+offset_right = 22173.0
+offset_bottom = 11762.0
+color = Color(0, 0, 0.25490198, 0.44705883)
+
+[node name="Label2" type="Label" parent="." unique_id=1413276977]
+offset_left = 144.0
+offset_top = 143.0
+offset_right = 1674.0
+offset_bottom = 326.0
+text = "Why are you even playing this game?"
+label_settings = SubResource("LabelSettings_y7qsa")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label3" type="Label" parent="." unique_id=544839521]
+offset_left = 557.0
+offset_top = 270.0
+offset_right = 2087.0
+offset_bottom = 453.0
+text = "Press alt+F4 to leave"
+label_settings = SubResource("LabelSettings_p0qld")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=973421296]
+offset_left = 74.0
+offset_top = 347.0
+offset_right = 1762.0
+offset_bottom = 763.0
+theme_override_font_sizes/font_size = 100
+placeholder_text = "Because..."
+
+[node name="Button2" type="Button" parent="." unique_id=466834538]
+offset_left = 716.0
+offset_top = 818.0
+offset_right = 1150.0
+offset_bottom = 1012.0
+theme_override_font_sizes/font_size = 100
+text = "Send It"
+metadata/_edit_use_anchors_ = true

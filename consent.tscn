@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://7y08upf641my"]
+
+[ext_resource type="Script" uid="uid://cnskfxu6vcqbd" path="res://button_2.gd" id="1_ch6lb"]
+[ext_resource type="Script" uid="uid://chxr1bkhtb74e" path="res://buttson_2.gd" id="2_cjdga"]
+[ext_resource type="AudioStream" uid="uid://c6epbnjlbkmyy" path="res://trjujyr5hkui.mp3" id="3_byhp6"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_dpb2q"]
+font_size = 100
+
+[sub_resource type="LabelSettings" id="LabelSettings_ch6lb"]
+font_size = 80
+
+[node name="Node2D" type="Node2D" unique_id=1299193841]
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=670092001]
+offset_left = -17697.0
+offset_top = -7407.0
+offset_right = 22173.0
+offset_bottom = 11762.0
+color = Color(0, 0, 0.25490198, 0.44705883)
+
+[node name="Label" type="Label" parent="." unique_id=187398333]
+offset_left = 707.0
+offset_top = 193.0
+offset_right = 1188.0
+offset_bottom = 306.0
+text = "HEY YOU"
+label_settings = SubResource("LabelSettings_dpb2q")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label2" type="Label" parent="." unique_id=1145533287]
+offset_left = 415.0
+offset_top = 330.0
+offset_right = 1602.0
+offset_bottom = 513.0
+text = "Let me use your microphone"
+label_settings = SubResource("LabelSettings_ch6lb")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label3" type="Label" parent="." unique_id=2003441978]
+offset_left = 575.0
+offset_top = 716.0
+offset_right = 1934.0
+offset_bottom = 992.0
+scale = Vector2(0.6584942, 0.55821747)
+label_settings = SubResource("LabelSettings_ch6lb")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="." unique_id=1356441240]
+offset_left = 543.0
+offset_top = 471.0
+offset_right = 854.0
+offset_bottom = 665.0
+theme_override_font_sizes/font_size = 100
+text = "Ok"
+script = ExtResource("1_ch6lb")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=1525543659]
+offset_left = 1027.0
+offset_top = 471.0
+offset_right = 1461.0
+offset_bottom = 665.0
+theme_override_font_sizes/font_size = 100
+text = "Nah Bro"
+script = ExtResource("2_cjdga")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=941397912]
+stream = ExtResource("3_byhp6")
+volume_db = -4.269
+autoplay = true
+parameters/looping = true

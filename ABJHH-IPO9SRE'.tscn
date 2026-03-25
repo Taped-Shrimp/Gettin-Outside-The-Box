@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://btvthtagy6lvj"]
+
+[ext_resource type="Script" uid="uid://df5w4pnipdsw5" path="res://abjhh_ipo_9sre'.gd" id="1_k3co0"]
+[ext_resource type="Texture2D" uid="uid://chomxqs2jyr50" path="res://piper.png" id="2_c6nss"]
+[ext_resource type="Script" uid="uid://byanyjtnkgleo" path="res://label_2.gd" id="2_wmwdf"]
+[ext_resource type="Script" uid="uid://1lhseapcqhke" path="res://spriste_2d_2.gd" id="3_c6nss"]
+[ext_resource type="AudioStream" uid="uid://bvd71d5e48pj7" path="res://load.mp3" id="6_gantr"]
+[ext_resource type="Script" uid="uid://rrrbmswdxd7o" path="res://color_rect_4.gd" id="6_uq7ty"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_k3co0"]
+font_size = 400
+
+[node name="Node2D" type="Node2D" unique_id=1201688749]
+script = ExtResource("1_k3co0")
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1219228984]
+modulate = Color(0, 0, 0, 1)
+offset_left = -17697.0
+offset_top = -7407.0
+offset_right = 22173.0
+offset_bottom = 11762.0
+
+[node name="Label2" type="Label" parent="." unique_id=970786417]
+modulate = Color(1, 0, 0, 1)
+offset_left = 135.0
+offset_top = 63.0
+offset_right = 1637.0
+offset_bottom = 510.0
+scale = Vector2(0.8108391, 0.91409445)
+text = "Loadin'"
+label_settings = SubResource("LabelSettings_k3co0")
+script = ExtResource("2_wmwdf")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=938038379]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(1558, 645)
+rotation = -0.5235988
+scale = Vector2(0.8244537, 0.6599422)
+texture = ExtResource("2_c6nss")
+script = ExtResource("3_c6nss")
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=1001075086]
+offset_left = -17697.0
+offset_top = -7407.0
+offset_right = 22173.0
+offset_bottom = 11762.0
+script = ExtResource("6_uq7ty")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=527116942]
+stream = ExtResource("6_gantr")
+autoplay = true
+parameters/looping = false
